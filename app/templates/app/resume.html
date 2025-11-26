@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume-{{user_profile.Name}}</title>
+</head>
+<body>
+    <h2>{{user_profile.Name}}</h2>
+    <h2>{{user_profile.Email}}</h2>
+    <h2>{{user_profile.Phone}}</h2>
+    <hr/>
+    <h3>Summary</h3>
+    <p>{{user_profile.Summary}}</p>
+    <hr/>
+    <h3>Skills</h3>
+    <p>{{user_profile.Skills}}</p>
+    <hr/>
+    <h3>Education</h3>
+    <ul>
+        <li>Schoolind:{{user_profile.School}}</li>
+        <li>Degree:{{user_profile.degree}} from {{user_profile.university}}</li>
+    </ul>
+    <hr/>
+    <h3>Previous Work</h3>
+    <p>{{user_profile.Previous_work}}</p>
+</body>
+</html>
